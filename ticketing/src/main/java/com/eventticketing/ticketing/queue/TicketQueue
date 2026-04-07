@@ -1,0 +1,8 @@
+package com.eventticketing.queue;
+
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class TicketQueue {
+    public static Queue<Long> queue = new LinkedList<>();
+}

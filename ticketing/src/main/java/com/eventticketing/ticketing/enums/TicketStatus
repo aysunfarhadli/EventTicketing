@@ -1,0 +1,7 @@
+package com.eventticketing.enums;
+
+public enum TicketStatus {
+    RESERVED,
+    SOLD,
+    CANCELLED
+}

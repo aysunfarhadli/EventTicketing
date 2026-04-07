@@ -1,0 +1,22 @@
+package com.eventticketing.entity;
+
+import com.eventticketing.enums.EventStatus;
+import jakarta.persistence.*;
+import lombok.Data;
+
+@Entity
+@Data
+public class Event {
+
+    @Id
+    @GeneratedValue
+    private Long id;
+
+    private String title;
+
+    private int totalTickets;
+    private int availableTickets;
+
+    @Enumerated(EnumType.STRING)
+    private EventStatus status;
+}
